@@ -19,7 +19,7 @@
       pkgs = import nixpkgs {
         inherit system;
         config.allowUnfreePredicate = pkg:
-          builtins.elem (nixpkgs.lib.getName pkg) [ "claude-code" ];
+          builtins.elem (nixpkgs.lib.getName pkg) [ "claude-code" "antigravity-cli" ];
       };
     in {
       homeConfigurations."zhenpeng" = home-manager.lib.homeManagerConfiguration {
